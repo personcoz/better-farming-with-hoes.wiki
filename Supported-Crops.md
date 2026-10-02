@@ -9,3 +9,5 @@
 * Onions
 * Cabbages
 * Rice Panicles
+
+If you want any other data packs/mods to have compatibility added let me know on discord! - Note: if I can't see it doing well, I will probably have to reject it as its effort for no reward.
